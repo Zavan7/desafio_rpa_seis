@@ -173,3 +173,10 @@ poetry.toml
 # LSP config files
 pyrightconfig.json
 
+# BOT Review
+.pdf
+bot-review-2026-11-08.pdf
+.gitignore
+bot-review-2026-12-09.pdf
+esqueleto-volume-clean-code-aplicado-a-rpa.pdf
+volumes-extras-pendentes.md
